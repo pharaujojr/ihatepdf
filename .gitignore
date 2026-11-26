@@ -6,3 +6,6 @@ work/
 .env
 .DS_Store
 editor/
+__pycache__/
+*.pyc
+.claude/
